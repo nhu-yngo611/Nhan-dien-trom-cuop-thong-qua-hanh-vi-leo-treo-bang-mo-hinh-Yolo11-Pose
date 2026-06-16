@@ -1,0 +1,54 @@
+\babel@toc {vietnamese}{}\relax 
+\contentsline {chapter}{LỜI MỞ ĐẦU}{1}{chapter*.3}%
+\contentsline {chapter}{\numberline {1}GIỚI THIỆU}{3}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Lý do chọn đề tài}{3}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Mục đích nghiên cứu}{3}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Đối tượng và phạm vi nghiên cứu}{4}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Phương pháp nghiên cứu}{4}{section.1.4}%
+\contentsline {chapter}{\numberline {2}KIẾN THỨC CƠ BẢN}{6}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Xử lý ảnh số}{6}{section.2.1}%
+\contentsline {subsection}{\numberline {2.1.1}Khái niệm và các kỹ thuật cơ bản của xử lý ảnh số}{6}{subsection.2.1.1}%
+\contentsline {section}{\numberline {2.2}Mô hình YOLO}{7}{section.2.2}%
+\contentsline {subsection}{\numberline {2.2.1}YOLO là gì?}{7}{subsection.2.2.1}%
+\contentsline {subsection}{\numberline {2.2.2}Nguyên lý hoạt động của mô hình YOLO}{9}{subsection.2.2.2}%
+\contentsline {subsubsection}{Hệ thống chia lưới (Grid System)}{9}{section*.6}%
+\contentsline {subsubsection}{Cấu trúc dữ liệu đầu ra (Output Tensor)}{9}{section*.7}%
+\contentsline {subsubsection}{Hộp giới hạn và Bộ lọc Confidence}{10}{section*.8}%
+\contentsline {section}{\numberline {2.3}Ước lượng tư thế người và mô hình YOLOv11-Pose}{10}{section.2.3}%
+\contentsline {subsection}{\numberline {2.3.1}Khái niệm về bài toán ước lượng tư thế}{10}{subsection.2.3.1}%
+\contentsline {subsection}{\numberline {2.3.2}Khảo sát và lựa chọn mô hình ước lượng tư thế}{11}{subsection.2.3.2}%
+\contentsline {subsection}{\numberline {2.3.3}Hệ thống 17 điểm neo xương khớp - Keypoints}{12}{subsection.2.3.3}%
+\contentsline {subsection}{\numberline {2.3.4}Ý nghĩa thực tiễn đối với hệ thống nhận diện}{14}{subsection.2.3.4}%
+\contentsline {section}{\numberline {2.4}Tổng quan về bài toán phân tích hành vi}{15}{section.2.4}%
+\contentsline {section}{\numberline {2.5}Các thư viện và công cụ mã nguồn mở}{16}{section.2.5}%
+\contentsline {chapter}{\numberline {3}THIẾT KẾ MÔ HÌNH VÀ THUẬT TOÁN NHẬN DIỆN}{18}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Kiến trúc tổng thể của hệ thống}{18}{section.3.1}%
+\contentsline {subsection}{\numberline {3.1.1}Sơ đồ luồng dữ liệu (Data Flow Diagram - DFD)}{18}{subsection.3.1.1}%
+\contentsline {subsection}{\numberline {3.1.2}Phân tích cấu trúc chuyển đổi dữ liệu}{19}{subsection.3.1.2}%
+\contentsline {section}{\numberline {3.2}Thiết lập vùng giám sát - ROI và phân tích không gian}{20}{section.3.2}%
+\contentsline {subsection}{\numberline {3.2.1}Thiết lập vùng nguy hiểm (Danger Zone) linh hoạt}{20}{subsection.3.2.1}%
+\contentsline {subsection}{\numberline {3.2.2}Thuật toán kiểm tra điểm nằm trong đa giác (Ray Casting)}{22}{subsection.3.2.2}%
+\contentsline {section}{\numberline {3.3}Thuật toán phân tích động học bằng toán học Vector}{24}{section.3.3}%
+\contentsline {subsection}{\numberline {3.3.1}Suy luận góc gập gối bằng tích vô hướng}{24}{subsection.3.3.1}%
+\contentsline {subsection}{\numberline {3.3.2}Luật suy nghiệm biên độ góc (Heuristic Rule)}{25}{subsection.3.3.2}%
+\contentsline {section}{\numberline {3.4}Dung hợp quyết định logic và cơ chế chống báo động giả}{25}{section.3.4}%
+\contentsline {subsection}{\numberline {3.4.1}Luồng dung hợp Heuristic Logic (Decision Fusion)}{25}{subsection.3.4.1}%
+\contentsline {subsection}{\numberline {3.4.2}Xử lý nhiễu và cơ chế chống báo động giả (False Alarm)}{26}{subsection.3.4.2}%
+\contentsline {chapter}{\numberline {4}TRIỂN KHAI THỰC NGHIỆM}{29}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Thiết lập môi trường và dữ liệu thử nghiệm}{29}{section.4.1}%
+\contentsline {subsection}{\numberline {4.1.1}Cài đặt môi trường lập trình và tích hợp YOLOv11-Pose}{29}{subsection.4.1.1}%
+\contentsline {subsection}{\numberline {4.1.2}Xây dựng kịch bản và dữ liệu video thử nghiệm}{31}{subsection.4.1.2}%
+\contentsline {section}{\numberline {4.2}Triển khai giao diện giám sát thời gian thực bằng Streamlit}{33}{section.4.2}%
+\contentsline {subsection}{\numberline {4.2.1}Quản lý trạng thái phiên làm việc }{34}{subsection.4.2.1}%
+\contentsline {subsection}{\numberline {4.2.2}Tích hợp đa giác không gian và đồng bộ hệ tọa độ}{35}{subsection.4.2.2}%
+\contentsline {subsection}{\numberline {4.2.3}Xử lý luồng Video thời gian thực và hiệu ứng cảnh báo}{36}{subsection.4.2.3}%
+\contentsline {chapter}{\numberline {5}KẾT QUẢ ĐÁNH GIÁ MÔ HÌNH VÀ HỆ THỐNG}{38}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Hiệu quả của bộ lọc tiền xử lý CLAHE trong điều kiện thiếu sáng}{38}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Đánh giá độ chính xác nhận diện hành vi leo trèo}{39}{section.5.2}%
+\contentsline {subsection}{\numberline {5.2.1}Trường hợp đối tượng di chuyển bình thường (Bỏ qua báo động giả)}{40}{subsection.5.2.1}%
+\contentsline {subsection}{\numberline {5.2.2}Trường hợp đối tượng thực hiện hành vi xâm nhập (Kích hoạt báo động)}{41}{subsection.5.2.2}%
+\contentsline {section}{\numberline {5.3}Đánh giá tốc độ xử lý thời gian thực (FPS)}{41}{section.5.3}%
+\contentsline {chapter}{\numberline {6}KẾT LUẬN}{44}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Kết luận chung}{44}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Hướng phát triển tương lai}{45}{section.6.2}%
+\contentsline {chapter}{TÀI LIỆU THAM KHẢO}{46}{Item.12}%
